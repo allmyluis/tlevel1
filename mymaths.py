@@ -10,3 +10,10 @@ def addnumbers():
 
 addnumbers()
 
+def subtractnumbers():
+    a = int(input("Enter a whole number"))
+    b = int(input("Enter another whole number"))
+    c = a - b
+    print(c)
+
+subtractnumbers()
